@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Model weights / checkpoints (too large for git)
+*.pth
+*.pt
+*.pkl
+*.onnx
+
+# Raw data, features and media (not part of the code repository)
+*.npy
+*.npz
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.zip
+data/
+*.csv
+
+# Office documents
+*.docx
+*.xlsx
+*.pdf
+
+# Logs / editor
+*.log
+.vscode/
+.idea/
+.claude/

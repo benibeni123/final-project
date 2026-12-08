@@ -1,0 +1,19 @@
+# Python 3.10.11 — versions taken from the project's venv (pip list)
+# torch / torchvision were installed as CUDA 12.8 builds (+cu128): https://pytorch.org/get-started/locally/
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.15.3
+matplotlib==3.10.8
+seaborn==0.13.2
+pillow==12.2.0
+opencv-python==4.13.0.92
+mediapipe==0.10.9
+ultralytics==8.4.40
+tqdm==4.67.3
+
+# Only for SUPERVISOR_REQUIREMENTS_PACKAGE/_scripts (Word/Excel export)
+python-docx
+openpyxl
